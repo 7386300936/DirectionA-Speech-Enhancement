@@ -1,0 +1,79 @@
+
+Direction A 50-Epoch Fresh Training Final Results Summary
+
+
+
+Model modification:
+
+- Direction A: Pooling -> FC -> Sigmoid -> Scaling
+
+- Dynamic cyclic weighting added in model_SC_CHM_Fusion.py
+
+
+
+Training:
+
+- Dataset used: 40%
+
+- Training type: Fresh training from Epoch 1 to Epoch 50
+
+- Total epochs completed: 50
+
+- Final Epoch 50 train loss: -15.2160
+
+- Final Epoch 50 validation/dev loss: -13.6638
+
+- Best validation/dev loss: -13.6757
+
+- Best model epoch: 32
+
+- Best checkpoint: Gpt_version/checkpoint_directionA_40_50epochs_fresh/best.pt.tar
+
+- Final checkpoint: Gpt_version/checkpoint_directionA_40_50epochs_fresh/50.pt.tar
+
+- Training log: Gpt_version/checkpoint_directionA_40_50epochs_fresh/trainer.log
+
+- Terminal log: Gpt_version/directionA_40_50epochs_fresh_terminal.log
+
+
+
+Testing:
+
+- Test set: final_dataset/tt
+
+- Test files: 1152
+
+- Checkpoint used for testing: Gpt_version/checkpoint_directionA_40_50epochs_fresh/best.pt.tar
+
+- Average SI-SNR before: 0.0039 dB
+
+- Average SI-SNR after: 14.2563 dB
+
+- Average SI-SNRi: 14.2525 dB
+
+- Average PESQ before: 1.3433
+
+- Average PESQ after: 2.3983
+
+- Average PESQ improvement: 1.0550
+
+- Average STOI before: 0.5824
+
+- Average STOI after: 0.7738
+
+- Average STOI improvement: 0.1914
+
+- Average inference time per file: 0.1293 sec
+
+- Total evaluation time: 17.22 min
+
+- Results CSV: Gpt_version/directionA_full_metrics_50epochs_fresh_results.csv
+
+- Results log: Gpt_version/directionA_full_metrics_50epochs_fresh_results.log
+
+
+
+Note:
+
+The best model is from Epoch 32 because it achieved the best validation/dev loss of -13.6757. Epoch 50 continued training, but validation did not improve after Epoch 32. Therefore, best.pt.tar should be used for final testing and reporting.
+

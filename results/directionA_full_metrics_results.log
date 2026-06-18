@@ -1,0 +1,45 @@
+Gpt_version/eval_directionA_full_metrics.py:132: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  ckpt = th.load(ckpt_path, map_location=device)
+/home/kaldi/anaconda3/envs/storm/lib/python3.8/site-packages/torch/functional.py:666: UserWarning: A window was not provided. A rectangular window will be applied,which is known to cause spectral leakage. Other windows such as torch.hann_window or torch.hamming_window can are recommended to reduce spectral leakage.To suppress this warning and use a rectangular window, explicitly set `window=torch.ones(n_fft, device=<device>)`. (Triggered internally at ../aten/src/ATen/native/SpectralOps.cpp:836.)
+  return _VF.stft(input, n_fft, hop_length, win_length, window,  # type: ignore[attr-defined]
+device: cuda
+Loaded checkpoint: Gpt_version/checkpoint_directionA_40_30epochs/best.pt.tar
+Total test files: 1152
+50/1152 | SI-SNRi: 14.8129 dB | PESQ: 2.4402 | STOI: 0.7417 | Time: 0.1315s
+100/1152 | SI-SNRi: 14.3356 dB | PESQ: 2.3693 | STOI: 0.7537 | Time: 0.1300s
+150/1152 | SI-SNRi: 14.2667 dB | PESQ: 2.3911 | STOI: 0.7565 | Time: 0.1296s
+200/1152 | SI-SNRi: 14.1324 dB | PESQ: 2.3764 | STOI: 0.7585 | Time: 0.1293s
+250/1152 | SI-SNRi: 14.1221 dB | PESQ: 2.3766 | STOI: 0.7645 | Time: 0.1292s
+300/1152 | SI-SNRi: 14.0896 dB | PESQ: 2.3768 | STOI: 0.7701 | Time: 0.1291s
+350/1152 | SI-SNRi: 14.1758 dB | PESQ: 2.3823 | STOI: 0.7685 | Time: 0.1291s
+400/1152 | SI-SNRi: 14.2077 dB | PESQ: 2.3916 | STOI: 0.7692 | Time: 0.1291s
+450/1152 | SI-SNRi: 14.2222 dB | PESQ: 2.3855 | STOI: 0.7697 | Time: 0.1290s
+500/1152 | SI-SNRi: 14.2518 dB | PESQ: 2.3876 | STOI: 0.7683 | Time: 0.1290s
+550/1152 | SI-SNRi: 14.2438 dB | PESQ: 2.3905 | STOI: 0.7686 | Time: 0.1290s
+600/1152 | SI-SNRi: 14.2012 dB | PESQ: 2.3906 | STOI: 0.7676 | Time: 0.1290s
+650/1152 | SI-SNRi: 14.2073 dB | PESQ: 2.3900 | STOI: 0.7673 | Time: 0.1290s
+700/1152 | SI-SNRi: 14.2414 dB | PESQ: 2.3914 | STOI: 0.7665 | Time: 0.1290s
+750/1152 | SI-SNRi: 14.2667 dB | PESQ: 2.3923 | STOI: 0.7665 | Time: 0.1290s
+800/1152 | SI-SNRi: 14.2663 dB | PESQ: 2.3914 | STOI: 0.7673 | Time: 0.1290s
+850/1152 | SI-SNRi: 14.2639 dB | PESQ: 2.3933 | STOI: 0.7674 | Time: 0.1290s
+900/1152 | SI-SNRi: 14.2587 dB | PESQ: 2.3923 | STOI: 0.7684 | Time: 0.1290s
+950/1152 | SI-SNRi: 14.2569 dB | PESQ: 2.3924 | STOI: 0.7693 | Time: 0.1290s
+1000/1152 | SI-SNRi: 14.2241 dB | PESQ: 2.3935 | STOI: 0.7696 | Time: 0.1290s
+1050/1152 | SI-SNRi: 14.1976 dB | PESQ: 2.3900 | STOI: 0.7695 | Time: 0.1290s
+1100/1152 | SI-SNRi: 14.2036 dB | PESQ: 2.3892 | STOI: 0.7713 | Time: 0.1290s
+1150/1152 | SI-SNRi: 14.2115 dB | PESQ: 2.3922 | STOI: 0.7717 | Time: 0.1290s
+1152/1152 | SI-SNRi: 14.2139 dB | PESQ: 2.3929 | STOI: 0.7717 | Time: 0.1290s
+===================================
+Average SI-SNR before: 0.0039 dB
+Average SI-SNR after : 14.2178 dB
+Average SI-SNRi      : 14.2139 dB
+Average PESQ before  : 1.3427
+Average PESQ after   : 2.3929
+Average PESQ improve : 1.0502
+Average STOI before  : 0.5824
+Average STOI after   : 0.7717
+Average STOI improve : 0.1893
+Average inference time per file: 0.1290 sec
+Total evaluation time: 17.32 min
+Saved CSV: Gpt_version/directionA_full_metrics_results.csv
+✅ Full SI-SNRi + PESQ + STOI evaluation finished

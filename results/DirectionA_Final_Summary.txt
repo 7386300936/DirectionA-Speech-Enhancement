@@ -1,0 +1,69 @@
+
+Direction A Final Results Summary
+
+
+
+Model modification:
+
+- Direction A: Pooling -> FC -> Sigmoid -> Scaling
+
+- Dynamic cyclic weighting added in model_SC_CHM_Fusion.py
+
+
+
+Training:
+
+- Dataset used: 40%
+
+- Epochs: 30
+
+- Training started: June 3, 15:14
+
+- Training finished: June 5, 10:11
+
+- Total training time: approximately 43 hours
+
+- Final train loss: -14.5195
+
+- Final validation loss: -13.5801
+
+- Best checkpoint: Gpt_version/checkpoint_directionA_40_30epochs/best.pt.tar
+
+- Loss graph: Gpt_version/directionA_40_30epochs_loss_curve.png
+
+
+
+Testing:
+
+- Test set: final_dataset/tt
+
+- Test files: 1152
+
+- Average SI-SNR before: 0.0039 dB
+
+- Average SI-SNR after: 14.2178 dB
+
+- Average SI-SNRi: 14.2139 dB
+
+- Average PESQ before: 1.3427
+
+- Average PESQ after: 2.3929
+
+- Average PESQ improvement: 1.0502
+
+- Average STOI before: 0.5824
+
+- Average STOI after: 0.7717
+
+- Average STOI improvement: 0.1893
+
+- Average inference time per file: 0.1290 sec
+
+- Total evaluation time: 17.32 min
+
+
+
+Note:
+
+The original trainer.py had a plotting bug where train_loss_lst and dev_loss_lst were re-initialized inside the epoch loop. This affected only automatic loss graph generation, not model training or checkpoints. The loss graph was generated from the actual recorded trainer.log values, and trainer.py has been fixed for future runs.
+

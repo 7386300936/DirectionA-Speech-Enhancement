@@ -1,0 +1,46 @@
+nohup: ignoring input
+Gpt_version/eval_directionA_full_metrics_50epochs_fresh.py:132: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  ckpt = th.load(ckpt_path, map_location=device)
+/home/kaldi/anaconda3/envs/storm/lib/python3.8/site-packages/torch/functional.py:666: UserWarning: A window was not provided. A rectangular window will be applied,which is known to cause spectral leakage. Other windows such as torch.hann_window or torch.hamming_window can are recommended to reduce spectral leakage.To suppress this warning and use a rectangular window, explicitly set `window=torch.ones(n_fft, device=<device>)`. (Triggered internally at ../aten/src/ATen/native/SpectralOps.cpp:836.)
+  return _VF.stft(input, n_fft, hop_length, win_length, window,  # type: ignore[attr-defined]
+device: cuda
+Loaded checkpoint: Gpt_version/checkpoint_directionA_40_50epochs_fresh/best.pt.tar
+Total test files: 1152
+50/1152 | SI-SNRi: 14.8616 dB | PESQ: 2.4400 | STOI: 0.7442 | Time: 0.1322s
+100/1152 | SI-SNRi: 14.3543 dB | PESQ: 2.3772 | STOI: 0.7557 | Time: 0.1308s
+150/1152 | SI-SNRi: 14.3059 dB | PESQ: 2.4002 | STOI: 0.7590 | Time: 0.1305s
+200/1152 | SI-SNRi: 14.1605 dB | PESQ: 2.3809 | STOI: 0.7608 | Time: 0.1302s
+250/1152 | SI-SNRi: 14.1556 dB | PESQ: 2.3820 | STOI: 0.7664 | Time: 0.1299s
+300/1152 | SI-SNRi: 14.1245 dB | PESQ: 2.3803 | STOI: 0.7720 | Time: 0.1297s
+350/1152 | SI-SNRi: 14.2169 dB | PESQ: 2.3868 | STOI: 0.7706 | Time: 0.1297s
+400/1152 | SI-SNRi: 14.2559 dB | PESQ: 2.3978 | STOI: 0.7716 | Time: 0.1296s
+450/1152 | SI-SNRi: 14.2664 dB | PESQ: 2.3897 | STOI: 0.7720 | Time: 0.1296s
+500/1152 | SI-SNRi: 14.3032 dB | PESQ: 2.3929 | STOI: 0.7706 | Time: 0.1295s
+550/1152 | SI-SNRi: 14.2913 dB | PESQ: 2.3952 | STOI: 0.7707 | Time: 0.1296s
+600/1152 | SI-SNRi: 14.2542 dB | PESQ: 2.3946 | STOI: 0.7698 | Time: 0.1295s
+650/1152 | SI-SNRi: 14.2566 dB | PESQ: 2.3936 | STOI: 0.7696 | Time: 0.1295s
+700/1152 | SI-SNRi: 14.2757 dB | PESQ: 2.3941 | STOI: 0.7686 | Time: 0.1295s
+750/1152 | SI-SNRi: 14.2967 dB | PESQ: 2.3952 | STOI: 0.7687 | Time: 0.1294s
+800/1152 | SI-SNRi: 14.3057 dB | PESQ: 2.3948 | STOI: 0.7695 | Time: 0.1294s
+850/1152 | SI-SNRi: 14.2946 dB | PESQ: 2.3966 | STOI: 0.7696 | Time: 0.1294s
+900/1152 | SI-SNRi: 14.2941 dB | PESQ: 2.3961 | STOI: 0.7706 | Time: 0.1294s
+950/1152 | SI-SNRi: 14.2895 dB | PESQ: 2.3962 | STOI: 0.7715 | Time: 0.1294s
+1000/1152 | SI-SNRi: 14.2598 dB | PESQ: 2.3969 | STOI: 0.7718 | Time: 0.1293s
+1050/1152 | SI-SNRi: 14.2330 dB | PESQ: 2.3940 | STOI: 0.7717 | Time: 0.1293s
+1100/1152 | SI-SNRi: 14.2409 dB | PESQ: 2.3942 | STOI: 0.7735 | Time: 0.1293s
+1150/1152 | SI-SNRi: 14.2501 dB | PESQ: 2.3977 | STOI: 0.7738 | Time: 0.1293s
+1152/1152 | SI-SNRi: 14.2525 dB | PESQ: 2.3983 | STOI: 0.7738 | Time: 0.1293s
+===================================
+Average SI-SNR before: 0.0039 dB
+Average SI-SNR after : 14.2563 dB
+Average SI-SNRi      : 14.2525 dB
+Average PESQ before  : 1.3433
+Average PESQ after   : 2.3983
+Average PESQ improve : 1.0550
+Average STOI before  : 0.5824
+Average STOI after   : 0.7738
+Average STOI improve : 0.1914
+Average inference time per file: 0.1293 sec
+Total evaluation time: 17.22 min
+Saved CSV: Gpt_version/directionA_full_metrics_50epochs_fresh_results.csv
+✅ Full SI-SNRi + PESQ + STOI evaluation finished

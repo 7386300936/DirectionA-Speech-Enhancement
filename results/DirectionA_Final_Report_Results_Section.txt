@@ -1,0 +1,23 @@
+
+Results and Discussion
+
+
+
+This experiment evaluates the proposed Direction A dynamic cyclic weighting method using 40% of the training dataset. Direction A modifies the original model by adding an input-adaptive weighting mechanism based on Pooling, Fully Connected layer, Sigmoid activation, and Scaling. The model was trained using fresh 50-epoch training, and the best checkpoint was selected based on validation loss.
+
+
+
+The 50-epoch training completed successfully. The final epoch reached a training loss of -15.2160 and a validation loss of -13.6638. However, the best validation loss was achieved at Epoch 32 with a value of -13.6757. After Epoch 32, the training loss continued to decrease, but the validation loss did not improve. This indicates that the model continued learning the training data, while generalization performance became stable. Therefore, the best checkpoint from Epoch 32 was selected for final testing.
+
+
+
+The final evaluation was performed on 1152 test files from final_dataset/tt. The proposed Direction A model improved SI-SNR from 0.0039 dB to 14.2563 dB, giving an average SI-SNR improvement of 14.2525 dB. PESQ improved from 1.3433 to 2.3983, giving an improvement of 1.0550. STOI improved from 0.5824 to 0.7738, giving an improvement of 0.1914. The average inference time per file was 0.1293 seconds.
+
+
+
+Compared with the 30-epoch model, the 50-epoch fresh model achieved slightly better results. SI-SNRi improved from 14.2139 dB to 14.2525 dB, PESQ improvement increased from 1.0502 to 1.0550, and STOI improvement increased from 0.1893 to 0.1914. The inference time remained almost unchanged, increasing only from 0.1290 seconds to 0.1293 seconds per file. These results show that longer training provides a small performance improvement while maintaining nearly the same inference speed.
+
+
+
+Overall, the Direction A method successfully improves speech enhancement performance. The validation curve shows that the best model occurs before the final epoch, so selecting the best validation checkpoint is important. For final reporting, the Epoch 32 best checkpoint from the 50-epoch fresh training is used.
+

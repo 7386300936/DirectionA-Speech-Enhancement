@@ -1,0 +1,97 @@
+
+Direction A: 30-Epoch vs 50-Epoch Comparison
+
+
+
+Dataset:
+
+- Training data: 40%
+
+- Test set: final_dataset/tt
+
+- Test files: 1152
+
+- Method: Direction A, Pooling -> FC -> Sigmoid -> Scaling
+
+
+
+30-Epoch Result:
+
+- Best checkpoint: Gpt_version/checkpoint_directionA_40_30epochs/best.pt.tar
+
+- Final train loss: -14.5195
+
+- Final validation/dev loss: -13.5801
+
+- Average SI-SNR before: 0.0039 dB
+
+- Average SI-SNR after: 14.2178 dB
+
+- Average SI-SNRi: 14.2139 dB
+
+- Average PESQ before: 1.3427
+
+- Average PESQ after: 2.3929
+
+- Average PESQ improvement: 1.0502
+
+- Average STOI before: 0.5824
+
+- Average STOI after: 0.7717
+
+- Average STOI improvement: 0.1893
+
+- Average inference time per file: 0.1290 sec
+
+
+
+50-Epoch Fresh Result:
+
+- Best checkpoint: Gpt_version/checkpoint_directionA_40_50epochs_fresh/best.pt.tar
+
+- Best model epoch: 32
+
+- Final Epoch 50 train loss: -15.2160
+
+- Final Epoch 50 validation/dev loss: -13.6638
+
+- Best validation/dev loss: -13.6757
+
+- Average SI-SNR before: 0.0039 dB
+
+- Average SI-SNR after: 14.2563 dB
+
+- Average SI-SNRi: 14.2525 dB
+
+- Average PESQ before: 1.3433
+
+- Average PESQ after: 2.3983
+
+- Average PESQ improvement: 1.0550
+
+- Average STOI before: 0.5824
+
+- Average STOI after: 0.7738
+
+- Average STOI improvement: 0.1914
+
+- Average inference time per file: 0.1293 sec
+
+
+
+Improvement of 50-Epoch over 30-Epoch:
+
+- SI-SNRi improvement: +0.0386 dB
+
+- PESQ improvement: +0.0048
+
+- STOI improvement: +0.0021
+
+- Inference time change: +0.0003 sec/file
+
+
+
+Conclusion:
+
+The 50-epoch fresh training gives slightly better SI-SNRi, PESQ, and STOI compared with the 30-epoch model. However, the best model occurs at Epoch 32, while later epochs continue reducing training loss without improving validation loss. Therefore, for final reporting, the 50-epoch best checkpoint from Epoch 32 should be used.
+
